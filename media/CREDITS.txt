@@ -1,0 +1,28 @@
+机器人研究短片　｜　来源与致谢
+仿真研究 · Krist21a　　轨迹可视化 · Blender
+
+01　双臂装配　Dual Panda
+机械臂为 Franka Emika Panda。双臂模型改编自 Google DeepMind 的 MuJoCo Menagerie，Panda 模型包采用 Apache-2.0。连接器按 Hirose FH12A-30S-0.5SH(55) 公开规格独立建模。翻盖由独立工装驱动，卡止和压紧为工程近似。片中回拉测试记录排线的机械保持。
+https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/franka_emika_panda
+https://www.hirose.com/en/product/p/CL0586-0556-5-55
+
+画面来自仿真记录。品牌和型号用于说明原型及来源，不代表厂商背书。
+
+
+机器人研究短片　｜　来源与致谢
+仿真研究 · Krist21a　　轨迹可视化 · Blender
+
+02　四臂连续穿引　Multi-arm RCM
+达芬奇式四臂工程与本体 CAD　© 2026 Krist21a · MIT
+器械网格　© 2024 da Vinci Research Kit · jhu-dvrk/dvrk_model · MIT
+基于原四臂模型与器械标定，在非解剖柔性试片上模拟连续穿引。
+https://github.com/Krist21a/davinci-multiarm-rcm-simulation
+https://github.com/jhu-dvrk/dvrk_model/tree/90472a933995acaa88d84eb5c58aeee4cd17e9f3
+
+画面来自仿真记录。品牌和型号用于说明原型及来源，不代表厂商背书。
+
+
+Krist21a · ARGOS. One square per standard-split parent ID, in sorted order. Purple indicates adaptive-only success, orange indicates plan-once-only success, and grey indicates agreement. Source: evidence/decisions.csv.
+
+
+Krist21a · Simulated handover with two grippers. Local controlled-vocabulary study. Event signals are synthetic. No audio or physical trials.

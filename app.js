@@ -1,0 +1,25 @@
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+function language(zh){
+  document.documentElement.lang=zh?'zh':'en';
+  $('#lang').textContent=zh?'EN':'中文';
+  all('a[href*=".html"]').forEach(a=>{
+    let u=new URL(a.href);
+    if(!u.pathname.endsWith('.html'))return;
+    if(zh)u.searchParams.set('lang','zh');else u.searchParams.delete('lang');
+    a.href=u.href
+  });
+}
+language(new URL(location.href).searchParams.get('lang')==='zh');
+$('#lang').onclick=()=>{let zh=document.documentElement.lang!=='zh';language(zh);let u=new URL(location.href);if(zh)u.searchParams.set('lang','zh');else u.searchParams.delete('lang');try{history.replaceState({},'',u)}catch{}};
+const modal=$('dialog');
+if(modal){
+  let i=0;const items=all('.slide');
+  function step(delta){i=(i+delta+items.length)%items.length;items.forEach((el,n)=>el.hidden=i!==n)}
+  $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+  $('#play').onclick=()=>{modal.showModal();modal.querySelector('video').play().catch(()=>{})};
+  $('#close').onclick=()=>modal.close();modal.onclose=()=>modal.querySelector('video').pause();
+}
+all('.switch button').forEach((btn,index)=>btn.onclick=()=>{
+  all('.switch button').forEach((t,i)=>t.setAttribute('aria-pressed',i===index));
+  all('.bars').forEach((t,i)=>t.hidden=i!==index)
+});
