@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Contact · Screening Room · Krist21a</title>
+<meta name="description" content="After Contact: a 90-second bilingual robotics simulation showreel by Krist21a spanning ARGOS 2.5, SCRUB Hands, and THREADLOCK G.">
+<link href="style.css" rel="stylesheet"><script src="app.js" defer></script>
+<style>
+.theatre{background:#0b0a12;color:#f5f4fa;border-radius:14px;padding:18px;margin:28px 0 18px}
+.theatre video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;display:block}
+.cuebar{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0 6px}
+.cuebar button{text-align:left;padding:10px 4px;border-top:2px solid #3c3850;color:#aba7bd;font-size:13px;line-height:1.35}
+.cuebar button time{display:block;font:600 11px/1.4 Consolas,monospace;color:#c2a7ff}
+.cuebar button[aria-current=true],.cuebar button:hover{border-color:#c2a7ff;color:#fff}
+.shots{display:grid;gap:14px;margin-top:26px}
+.shot-card{display:grid;grid-template-columns:220px 1fr auto;gap:20px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.shot-card img{width:220px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;cursor:pointer}
+.shot-card time{font:600 12px/1.4 Consolas,monospace;color:var(--ac)}
+.shot-card h3{font-size:18px;margin:2px 0 6px}
+.shot-card p{font-size:14px;margin:0}
+.shot-card a{font-size:13px;font-weight:600;color:var(--ac);white-space:nowrap;padding:7px 13px;border:1px solid #d5cde8;border-radius:20px}
+.shot-card a:hover{background:#f0ebf9}
+.disclaimer{margin-top:24px;padding:16px 20px;background:#f0eef6;border-radius:10px;font-size:14px;color:var(--grey)}
+@media(max-width:860px){.cuebar{grid-template-columns:repeat(3,1fr)}.shot-card{grid-template-columns:1fr}.shot-card img{width:100%}}
+</style></head>
+<body><header><a class="brand" href="index.html"><svg viewBox="0 0 40 40" fill="#6742c8" aria-hidden="true"><path d="M3 4h8v32H3zM14 17 27 4h10L19 22zM14 25l5-5 18 16H26z"/></svg>Krist21a</a><nav><a class="wide" href="index.html#about"><span class="en">About</span><span class="zh">关于</span></a>
+<a href="index.html#research"><span class="en">Research</span><span class="zh">研究</span></a><a href="reel.html"><span class="en">Reel</span><span class="zh">短片</span></a><a class="wide" href="index.html#platforms"><span class="en">Platforms</span><span class="zh">平台</span></a>
+<a href="https://github.com/Krist21a">GitHub ↗</a><button id="lang" aria-label="Switch language / 切换语言">中文</button></nav></header>
+<main>
+<section class="case">
+<div class="tag"><span class="en">Interactive screening room · 01:30 · Sound on</span><span class="zh">交互式分镜放映厅 · 01:30 · 建议开声</span></div>
+<h1><span class="en">After Contact</span><span class="zh">接触之后</span></h1>
+<p><span class="en">A 90-second simulation showreel shrinking from meter-scale quadruped footholds to centimeter-scale instrument sorting and millimeter-scale flexible cable latching. Rendered from deterministic MuJoCo logs with force-triggered stereo foley.</span><span class="zh">一部 90 秒机器人物理仿真短片，从米级四足触地推进到厘米级器械分拣与双臂交接，最终落到毫米级柔性排线锁合。全部动作源自真实 MuJoCo 记录，配以力信号触发的立体声拟音。</span></p>
+</section>
+<div class="theatre">
+<video id="reelPlayer" controls playsinline preload="metadata" poster="media/after-contact-poster.jpg" data-en="media/after-contact-en.mp4" data-zh="media/after-contact-zh.mp4" src="media/after-contact-en.mp4"></video>
+<div class="cuebar" id="cuebar">
+<button data-t="0"><time>00:00</time><span class="en">Foothold</span><span class="zh">落脚</span></button>
+<button data-t="7.542"><time>00:07.5</time><span class="en">World Model</span><span class="zh">世界模型</span></button>
+<button data-t="27.542"><time>00:27.5</time><span class="en">Tray Sorting</span><span class="zh">器械分拣</span></button>
+<button data-t="40.458"><time>00:40.5</time><span class="en">Handover</span><span class="zh">双臂交接</span></button>
+<button data-t="56"><time>00:56</time><span class="en">Cable Latch</span><span class="zh">排线锁合</span></button>
+<button data-t="87.5"><time>01:27.5</time><span class="en">Credits</span><span class="zh">片尾</span></button>
+</div>
+</div>
+<div class="section row" style="margin-top:44px"><h2><span class="en">Shot breakdown</span><span class="zh">分镜拆解</span></h2><span class="count">06 <span class="en">chapters</span><span class="zh">章节</span></span></div>
+<section class="shots" id="shotlist">
+<article class="shot-card"><img src="media/reel-argos-pad.jpg" data-t="0" alt="ARGOS 2.5 footpad contact"><div><time>00:00 – 00:07.5</time><h3><span class="en">Act I · Footpad Loading &amp; Sliding Tile</span><span class="zh">第一幕 · 足垫承重与滑动地砖</span></h3><p><span class="en">Paired views compare a fixed low-friction patch against a sliding tile under the same camera axis and scale.</span><span class="zh">同一机位与比例下对比固定低摩擦区与滑动地砖，说明仅凭足端滑移难以区分地面移位。</span></p></div><a href="https://github.com/Krist21a/argos-quadruped">argos-quadruped ↗</a></article>
+<article class="shot-card"><img src="media/reel-argos-split.jpg" data-t="7.542" alt="Four-way counterfactual rollout split"><div><time>00:07.5 – 00:15.5</time><h3><span class="en">Act I · Four Counterfactual Rollouts</span><span class="zh">第一幕 · 世界模型四种走法</span></h3><p><span class="en">Four actions branch from the same probe state (dev_1_6). Stopped branches dim smoothly to spotlight the surviving compensation gait.</span><span class="zh">从同一母状态（dev_1_6）分支出四种走法。停住的三路平滑降饱和，聚焦继续前行的补偿弱腿。</span></p></div><a href="argos.html"><span class="en">ARGOS report</span><span class="zh">ARGOS 报告</span> ↗</a></article>
+<article class="shot-card"><img src="media/reel-argos-push.jpg" data-t="15.542" alt="Autonomous patrol under 125 N lateral impulse"><div><time>00:15.5 – 00:27.5</time><h3><span class="en">Act I · Autonomous Patrol &amp; 125 N Impulse</span><span class="zh">第一幕 · 自主巡检与 125 N 侧向扰动</span></h3><p><span class="en">Continuous ICP + A* navigation absorbing a 125 N lateral push (+y) across the sliding tile before rerouting around obstacles.</span><span class="zh">ICP + A* 自主巡检途中承受 125 N 侧向冲击，调整步态重新站稳并绕行障碍物。</span></p></div><a href="https://github.com/Krist21a/argos-quadruped">argos-quadruped ↗</a></article>
+<article class="shot-card"><img src="media/scrub-hands.jpg" data-t="27.542" alt="SCRUB Hands Cycles surgical tray sorting"><div><time>00:27.5 – 00:40.5</time><h3><span class="en">Act II · Narrow-Finger Tray Sorting (15/15)</span><span class="zh">第二幕 · 窄指整盘分拣（15/15）</span></h3><p><span class="en">Blender Cycles sequence from development tray 9401 showing narrow-finger picking in clutter and full 15-slot inspection.</span><span class="zh">取自 9401 开发盘的 Blender Cycles 序列，展示杂乱料筐中的窄指夹持与整盘 15 槽位复检。</span></p></div><a href="https://github.com/Krist21a/scrub-hands">scrub-hands ↗</a></article>
+<article class="shot-card"><img src="media/reel-handover.jpg" data-t="40.458" alt="Force-gated dual-arm handover with load curve"><div><time>00:40.5 – 00:56.0</time><h3><span class="en">Act II · Force-Gated Handover &amp; Load Curve</span><span class="zh">第二幕 · 力反馈交接与载荷曲线</span></h3><p><span class="en">Trial 31500 overlaid with real vertical load telemetry (giver_Z_N / receiver_Z_N): 0.15 mm proof lift and 0.801 N verified on the left hand before release.</span><span class="zh">31500 实验叠加真实垂向载荷曲线：试举 0.15 mm 并确认左手独立承重 0.801 N 后，右手才松开。</span></p></div><a href="https://github.com/Krist21a/scrub-hands">scrub-hands ↗</a></article>
+<article class="shot-card"><img src="media/after-contact-poster.jpg" data-t="56" alt="THREADLOCK G flexible cable latching"><div><time>00:56.0 – 01:30.0</time><h3><span class="en">Act III · THREADLOCK G (FPC Latching)</span><span class="zh">第三幕 · THREADLOCK G（柔性排线锁合）</span></h3><p><span class="en">Dual Panda + Allegro Hand open the flip cover, insert the flexible cable, snap the latch on the final downbeat (01:21.56), and inspect the solder pins.</span><span class="zh">双 Panda 与 Allegro 灵巧手完成开盖、送线、压盖锁合（01:21.56 精准踩重拍）与背面焊脚检查。</span></p></div><a href="https://github.com/Krist21a/THREADLOCK">THREADLOCK ↗</a></article>
+</section>
+<div class="disclaimer"><strong><span class="en">Simulation scope &amp; transparency:</span><span class="zh">仿真边界与透明声明：</span></strong> <span class="en">All footage shows physics simulations (no real-hardware or clinical validation). Act III uses variable-speed playback; mechanical sound is synthesized from logged forces. The four-way rollout shows a single development case (dev_1_6) and does not estimate overall success rates.</span><span class="zh">全部画面均为物理仿真（无实机或临床验证）。第三幕为变速回放，机械拟音由接触力信号合成。四路世界模型分支仅为单个开发例（dev_1_6），不用于推断总体成功率。</span></div>
+</main>
+<footer><span>© Krist21a · <span class="en">Robotics research</span><span class="zh">机器人研究</span></span><a href="media/CREDITS.txt"><span class="en">Media credits</span><span class="zh">影像来源</span> ↗</a></footer>
+<script>
+const rp=document.getElementById('reelPlayer'),cb=document.getElementById('cuebar');
+function jump(t){rp.currentTime=t;rp.play().catch(()=>{});rp.scrollIntoView({behavior:'smooth',block:'center'});}
+function syncCue(){const t=rp.currentTime+.05;[...cb.children].forEach((b,i,a)=>b.setAttribute('aria-current',String(t>=+b.dataset.t&&(!a[i+1]||t<+a[i+1].dataset.t))));}
+[...cb.children].forEach(b=>b.onclick=()=>jump(+b.dataset.t));
+document.querySelectorAll('.shot-card img').forEach(img=>img.onclick=()=>jump(+img.dataset.t));
+rp.addEventListener('timeupdate',syncCue);rp.addEventListener('seeked',syncCue);syncCue();
+</script></body></html>

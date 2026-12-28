@@ -12,11 +12,10 @@
 
 </div>
 
-Four bilingual experimental reports with paired controls, interactive charts, and downloadable CSV evidence. No build step or external CDN is required.
+Four bilingual experimental reports plus the **90-second sound-on showreel [*After Contact*](reel.html)**, with paired controls, interactive charts, and downloadable CSV evidence. No build step or external CDN is required.
 
-- The silent 50-second compilation covers the dual-Panda fixture and four-arm supported sheet.
-- The separate handover clip uses a simulated gripper task.
-- The ARGOS diagram shows one square per parent family in the standard split.
+- [*After Contact*](reel.html) links three spatial scales: quadruped recovery (`argos-quadruped`), surgical tray sorting & handover (`scrub-hands`), and flexible cable latching (`THREADLOCK`).
+- All footage shows physics simulations with explicit playback-speed and single-rollout notes.
 
 ---
 

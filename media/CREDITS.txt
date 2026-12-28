@@ -26,3 +26,11 @@ Krist21a · ARGOS. One square per standard-split parent ID, in sorted order. Pur
 
 
 Krist21a · Simulated handover with two grippers. Local controlled-vocabulary study. Event signals are synthetic. No audio or physical trials.
+
+
+《接触之后 / After Contact》90 秒仿真短片（media/after-contact-en.mp4, media/after-contact-zh.mp4）
+- ARGOS 2.5（Unitree Aliengo 模型）：MuJoCo 仿真记录与足垫形变/巡检轨迹，仅限仿真，未做实机标定。
+- SCRUB Hands（Franka Emika Panda，Apache-2.0）：开发盘 9401 Blender Cycles 渲染序列与 31500 双臂交接载荷曲线。
+- THREADLOCK G（Franka Panda + Wonik Allegro V3，Apache-2.0 / BSD）：Blender Cycles 渲染与变速回放（12.47 s → 32 s）。
+- 声音：项目原创器乐与基于接触力信号触发的合成机械拟音。
+
