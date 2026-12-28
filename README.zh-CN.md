@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://krist21a.github.io/argos.html?lang=zh"><img src="media/argos.svg" alt="ARGOS 四足故障探测示意图" width="100%" /></a>
+      <a href="https://krist21a.github.io/argos.html?lang=zh"><img src="media/argos-dog.jpg" alt="Unitree Aliengo 四足机器人 MuJoCo 仿真渲染图" width="100%" /></a>
       <br /><b>ARGOS（四足探测与恢复）</b>
       <br /><sub><a href="https://krist21a.github.io/argos.html?lang=zh">交互报告</a> · <a href="https://github.com/Krist21a/argos-quadruped"><code>argos-quadruped</code></a></sub>
     </td>

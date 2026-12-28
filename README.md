@@ -36,7 +36,7 @@ Four bilingual experimental reports plus the **90-second sound-on showreel [*Aft
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://krist21a.github.io/argos.html"><img src="media/argos.svg" alt="ARGOS quadruped fault probing diagram" width="100%" /></a>
+      <a href="https://krist21a.github.io/argos.html"><img src="media/argos-dog.jpg" alt="Unitree Aliengo quadruped in MuJoCo studio simulation" width="100%" /></a>
       <br /><b>ARGOS (Quadruped Recovery)</b>
       <br /><sub><a href="https://krist21a.github.io/argos.html">Interactive report</a> · <a href="https://github.com/Krist21a/argos-quadruped"><code>argos-quadruped</code></a></sub>
     </td>

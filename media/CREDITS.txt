@@ -25,7 +25,9 @@ https://github.com/jhu-dvrk/dvrk_model/tree/90472a933995acaa88d84eb5c58aeee4cd17
 Krist21a · ARGOS. One square per standard-split parent ID, in sorted order. Purple indicates adaptive-only success, orange indicates plan-once-only success, and grey indicates agreement. Source: evidence/decisions.csv.
 
 
-Krist21a · Simulated handover with two grippers. Local controlled-vocabulary study. Event signals are synthetic. No audio or physical trials.
+Krist21a · Simulated handover with two grippers (media/lab.mp4, media/lab.png). Re-rendered from stored SCENE 30003 MuJoCo trajectories (impulse split: open_loop vs factor) in an ARGOS light-studio scene. No audio or physical trials.
+
+Krist21a · ARGOS quadruped card (media/argos-dog.jpg). Studio still exported from ARGOS 2.5 MuJoCo/Blender Cycles plate hall114.png (Unitree Aliengo model; simulation only).
 
 
 《接触之后 / After Contact》90 秒仿真短片（media/after-contact-en.mp4, media/after-contact-zh.mp4）
