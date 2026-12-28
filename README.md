@@ -27,7 +27,7 @@ Four bilingual experimental reports with paired controls, interactive charts, an
     <td align="center" width="50%">
       <a href="https://krist21a.github.io/assembly.html"><img src="media/assembly.jpg" alt="Dual-Panda flexible cable assembly" width="100%" /></a>
       <br /><b>Closing the Latch (FPC Assembly)</b>
-      <br /><sub><a href="https://krist21a.github.io/assembly.html">Interactive report</a> · <a href="https://github.com/Krist21a/bimanual-fpc-assembly"><code>bimanual-fpc-assembly</code></a></sub>
+      <br /><sub><a href="https://krist21a.github.io/assembly.html">Interactive report</a> · <a href="https://github.com/Krist21a/THREADLOCK"><code>THREADLOCK</code></a></sub>
     </td>
     <td align="center" width="50%">
       <a href="https://krist21a.github.io/stitch.html"><img src="media/stitch.jpg" alt="Four-arm RCM deformable sheet manipulation" width="100%" /></a>
@@ -57,6 +57,8 @@ Direct page links: [Assembly](assembly.html) · [Four-arm manipulation](stitch.h
 
 | Repository | Focus |
 | :--- | :--- |
+| [`THREADLOCK`](https://github.com/Krist21a/THREADLOCK) | Two Panda arms + Allegro dexterous hand FPC assembly (`20/20` vs `0/20` P1 retention, 32 s Blender film) |
+| [`scrub-hands`](https://github.com/Krist21a/scrub-hands) | Paired MuJoCo studies with two Franka Hands (*When is a second hand worth it?*) |
 | [`kuavo-bimanual-manipulation`](https://github.com/Krist21a/kuavo-bimanual-manipulation) | Unified Kuavo humanoid benchmarks in MuJoCo + ROS Noetic (MPC/WBC, ACT, DP3 & 3D industrial sorting) |
 | [`AutoStitch-Sim`](https://github.com/Krist21a/AutoStitch-Sim) | Offline dual-arm UR5 / UR5e laparoscopic suturing simulator (`S0–S8`, 3D tetrahedral pad & stereo review) |
 | [`davinci-multiarm-rcm-simulation`](https://github.com/Krist21a/davinci-multiarm-rcm-simulation) | CoppeliaSim multi-arm da Vinci-style RCM simulation & autonomous cutting platform |

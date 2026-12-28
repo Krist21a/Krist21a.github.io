@@ -27,7 +27,7 @@
     <td align="center" width="50%">
       <a href="https://krist21a.github.io/assembly.html?lang=zh"><img src="media/assembly.jpg" alt="双臂 Panda 柔性线缆装配" width="100%" /></a>
       <br /><b>Closing the Latch（FPC 柔性线缆装配）</b>
-      <br /><sub><a href="https://krist21a.github.io/assembly.html?lang=zh">交互报告</a> · <a href="https://github.com/Krist21a/bimanual-fpc-assembly"><code>bimanual-fpc-assembly</code></a></sub>
+      <br /><sub><a href="https://krist21a.github.io/assembly.html?lang=zh">交互报告</a> · <a href="https://github.com/Krist21a/THREADLOCK"><code>THREADLOCK</code></a></sub>
     </td>
     <td align="center" width="50%">
       <a href="https://krist21a.github.io/stitch.html?lang=zh"><img src="media/stitch.jpg" alt="四臂 RCM 柔性膜片操作" width="100%" /></a>
@@ -57,6 +57,8 @@
 
 | 仓库 | 内容定位 |
 | :--- | :--- |
+| [`THREADLOCK`](https://github.com/Krist21a/THREADLOCK) | 双 Panda + Allegro 灵巧手柔性排线装配（P1 `20/20` vs `0/20`，32 秒一镜到底影片） |
+| [`scrub-hands`](https://github.com/Krist21a/scrub-hands) | 双 Franka 机械手配对仿真实验（《第二只手什么时候值得出动？》） |
 | [`kuavo-bimanual-manipulation`](https://github.com/Krist21a/kuavo-bimanual-manipulation) | Kuavo 双臂人形机器人统一基准（MuJoCo + ROS Noetic：MPC/WBC、ACT、DP3 与 3D 工业分拣） |
 | [`AutoStitch-Sim`](https://github.com/Krist21a/AutoStitch-Sim) | 离线双臂 UR5 / UR5e 腔镜缝合仿真工作台（`S0–S8`、三维四面体软垫与双目复核） |
 | [`davinci-multiarm-rcm-simulation`](https://github.com/Krist21a/davinci-multiarm-rcm-simulation) | CoppeliaSim 四臂达芬奇式 RCM 协同仿真与自主切割平台 |
